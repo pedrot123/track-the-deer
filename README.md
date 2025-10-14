@@ -1,6 +1,7 @@
 # Track the Deer 
 This repository is a part of the research : 
 **A Comprehensive Evaluation of YOLO-based Deer Detection Performance on Edge Devices**
+Read the paper at https://arxiv.org/pdf/2509.20318 .
 
 This github repository contains the source code used for training and evaluation of YOLO models, exporting them to ONNX and using the ONNX models for inference testing on edge devices; NVIDIA Jetson AGX Xavier and Raspberry Pi 5.
 
